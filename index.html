@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="DEAL RADAR helps you spot great deals. Browse free deals or join Plus for access to eligible high-value offers.">
+  <title>DEAL RADAR — Find the deal. Keep the savings.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Deal Radar home"><span class="brand-mark">⌖</span> DEAL<span>RADAR</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#deals">Deals</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#membership">Plus</a>
+    </nav>
+    <a class="nav-cta" href="#membership">Join Plus <span>→</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR NEXT GREAT FIND STARTS HERE</div>
+        <h1>Find the deal.<br><em>Keep the savings.</em></h1>
+        <p>Hunt down worthwhile finds without hunting through a hundred tabs. Start browsing for free, or unlock eligible high-value deals with DEAL RADAR Plus.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#deals">Explore deals <span>↗</span></a>
+          <a class="text-btn" href="#membership">See Plus membership</a>
+        </div>
+        <div class="hero-note"><span>✓</span> No shipping markups from DEAL RADAR. Shipping is paid to the seller or retailer.</div>
+      </div>
+      <div class="radar-art" aria-label="Decorative radar illustration">
+        <div class="radar-ring ring-one"></div><div class="radar-ring ring-two"></div><div class="radar-ring ring-three"></div>
+        <div class="radar-sweep"></div><div class="radar-center">⌖</div>
+        <span class="radar-dot dot-a"></span><span class="radar-dot dot-b"></span><span class="radar-dot dot-c"></span>
+        <div class="radar-tag tag-a">DEAL FOUND</div><div class="radar-tag tag-b">PRICE WATCH</div>
+        <div class="radar-coords">40° 58' N &nbsp; 82° 36' W<br><small>SCANNING FOR SAVINGS</small></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Membership basics">
+      <div><strong>$0</strong><span>to browse eligible deals</span></div>
+      <div><strong>$10<span class="per">/mo</span></strong><span>DEAL RADAR Plus</span></div>
+      <div><strong>3%</strong><span>potential eligible seller commission</span></div>
+      <div><strong>$0</strong><span>shipping paid by DEAL RADAR</span></div>
+    </section>
+
+    <section class="deals-section" id="deals">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE RADAR SCREEN</div><h2>Browse the deals</h2><p>Find something worth a closer look.</p></div>
+        <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search deals..." aria-label="Search deals"></div>
+      </div>
+      <div class="filters" role="group" aria-label="Filter deals">
+        <button class="filter active" data-category="all">All finds</button>
+        <button class="filter" data-category="tech">Tech</button>
+        <button class="filter" data-category="home">Home</button>
+        <button class="filter" data-category="gaming">Gaming</button>
+        <button class="filter" data-category="style">Style</button>
+      </div>
+      <div class="demo-banner"><span>DEMO CONTENT</span> These are sample listings for the website preview, not verified live offers.</div>
+      <div class="deal-grid" id="deal-grid">
+        <article class="deal-card" data-category="tech" data-name="wireless headphones" data-price="89">
+          <div class="deal-visual visual-headphones"><span class="visual-icon">♫</span><span class="deal-chip">SAMPLE FIND</span></div>
+          <div class="deal-info"><div class="deal-category">TECH</div><h3>Wireless headphones</h3><div class="price-row"><strong>$89</strong><span class="old-price">Example: $129</span></div><p>Sample listing · Price not verified</p><button class="deal-link" data-demo="true">View sample details ↗</button></div>
+        </article>
+        <article class="deal-card" data-category="home" data-name="smart desk lamp" data-price="42">
+          <div class="deal-visual visual-lamp"><span class="visual-icon">◉</span><span class="deal-chip">SAMPLE FIND</span></div>
+          <div class="deal-info"><div class="deal-category">HOME</div><h3>Smart desk lamp</h3><div class="price-row"><strong>$42</strong><span class="old-price">Example: $59</span></div><p>Sample listing · Price not verified</p><button class="deal-link" data-demo="true">View sample details ↗</button></div>
+        </article>
+        <article class="deal-card" data-category="gaming" data-name="gaming controller" data-price="54">
+          <div class="deal-visual visual-controller"><span class="visual-icon">✣</span><span class="deal-chip">SAMPLE FIND</span></div>
+          <div class="deal-info"><div class="deal-category">GAMING</div><h3>Wireless gaming controller</h3><div class="price-row"><strong>$54</strong><span class="old-price">Example: $74</span></div><p>Sample listing · Price not verified</p><button class="deal-link" data-demo="true">View sample details ↗</button></div>
+        </article>
+        <article class="deal-card locked-card" data-category="tech" data-name="premium 4k television" data-price="899">
+          <div class="deal-visual visual-tv"><span class="visual-icon">▣</span><span class="deal-chip premium-chip">PLUS ACCESS</span></div>
+          <div class="deal-info"><div class="deal-category">TECH · PLUS</div><h3>Premium 4K television</h3><div class="price-row"><strong>$899</strong><span class="old-price">Example: $1,199</span></div><p>Sample high-value listing · Price not verified</p><button class="deal-link plus-link" data-plus="true">See Plus access ↗</button></div>
+        </article>
+      </div>
+      <p class="no-results" id="no-results" hidden>No matching sample deals. Try another search.</p>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="eyebrow">SIMPLE BY DESIGN</div><h2>How DEAL RADAR works</h2>
+      <div class="steps">
+        <div class="step"><span>01</span><h3>Spot a deal</h3><p>Browse listings and compare the displayed price with the seller's offer.</p></div>
+        <div class="step"><span>02</span><h3>Go to the seller</h3><p>When a live seller link is available, you complete the purchase with that seller or retailer.</p></div>
+        <div class="step"><span>03</span><h3>Seller ships it</h3><p>The seller handles delivery. Shipping costs are paid by the customer and are not covered by DEAL RADAR.</p></div>
+      </div>
+    </section>
+
+    <section class="membership" id="membership">
+      <div class="membership-copy"><div class="eyebrow">UNLOCK THE HIGH-VALUE RADAR</div><h2>Big-ticket finds.<br><em>One simple membership.</em></h2><p>Browse eligible deals under $600 for free. DEAL RADAR Plus is planned to unlock eligible listings over $600.</p><div class="price-big">$10<span>/ month</span></div><a class="primary-btn" href="mailto:hello@dealradar.example?subject=DEAL%20RADAR%20Plus%20interest">I'm interested <span>↗</span></a><small>Membership checkout is not active yet. This button is an interest link, not a paid subscription.</small></div>
+      <div class="membership-card"><div class="card-top"><span>DEAL RADAR</span><span class="plus-badge">PLUS</span></div><div class="card-symbol">⌖</div><h3>PLUS MEMBER</h3><p>Access eligible offers over $600</p><ul><li>High-value deal access</li><li>Seller checkout</li><li>Customer pays shipping</li></ul><div class="card-price">$10 <span>/ month</span></div></div>
+    </section>
+
+    <section class="commission-note">
+      <div class="commission-icon">↗</div><div><h3>How DEAL RADAR can earn</h3><p>For eligible Plus purchases over $600, our target is a 3% commission paid by the seller or retailer under an agreed affiliate or referral partnership. The seller keeps the remaining sale proceeds, subject to their own fees and the partnership terms. The 3% is not an extra checkout charge to the customer.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">⌖</span> DEAL<span>RADAR</span></a><p>Find the deal. Keep the savings.</p><small>DEAL RADAR is an independent deal-discovery concept. Prices, discounts, availability, shipping and seller terms must be verified with the retailer before purchase. Sample listings are illustrative only.</small><div class="footer-bottom">© <span id="year"></span> DEAL RADAR · <a href="mailto:hello@dealradar.example">Contact</a></div></footer>
+
+  <dialog id="sample-dialog"><button class="dialog-close" aria-label="Close">×</button><div class="eyebrow">SAMPLE PREVIEW</div><h2>Not a live offer yet</h2><p>This listing is sample content. Before DEAL RADAR launches, we'll connect real seller offers and verify prices, availability, shipping details and referral terms.</p><button class="primary-btn dialog-ok">Got it</button></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
